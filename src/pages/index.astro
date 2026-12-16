@@ -30,6 +30,17 @@ const explainers = (await getCollection('explainers'))
 // image if it has one, otherwise the first image in its body (its chart).
 const picOf = (e: { data: { image?: string }; body: string }) =>
   e.data.image ?? e.body.match(/!\[[^\]]*\]\((\/images\/[^)\s]+)\)/)?.[1];
+// Explainers are evergreen, so they carry a topic label, not a date
+const TOPIC: Record<string, string> = {
+  'approved-investment': 'Investment', 'bankruptcy-malaysia': 'Debt', 'bond-yield': 'Bonds', 'brent-oil-price': 'Oil',
+  'budi95': 'Fuel', 'core-inflation': 'Prices', 'data-centres': 'Industry', 'electronics-exports': 'Trade',
+  'fdi-malaysia': 'Investment', 'federal-reserve': 'Interest rates', 'fiscal-deficit': 'Budget', 'foreign-fund-flows': 'Markets',
+  'gdp': 'Economy', 'income-tax-refund': 'Tax', 'inflation': 'Prices', 'ipo': 'Markets', 'js-sez': 'Investment',
+  'klci': 'Markets', 'malaysia-exports': 'Trade', 'median-wage': 'Jobs', 'minimum-wage': 'Jobs', 'opr': 'Interest rates',
+  'pmi': 'Economy', 'producer-price-index': 'Prices', 'ringgit': 'Ringgit', 'ron95-price': 'Fuel',
+  'unemployment-rate-malaysia': 'Jobs', 'us-inflation': 'Prices',
+};
+const topicOf = (slug: string) => TOPIC[slug] ?? 'Explained';
 const [expLead, ...expRest] = explainers;
 const expMore = expRest.slice(0, 4);
 
@@ -141,7 +152,7 @@ const shortDate = (d: Date) =>
       <>
         <section class="lead-brief">
           <div style="display: flex; flex-direction: column; gap: var(--space-2);">
-            <span class="eyebrow eyebrow--accent">Explainer · {shortDate(expLead.data.lastmod ?? expLead.data.date)}</span>
+            <span class="eyebrow eyebrow--accent">Explainer · {topicOf(expLead.slug)}</span>
             <h2 class="lead-brief__title"><a href={`/explainers/${expLead.slug}/`}>{expLead.data.title}</a></h2>
             <p class="lead-brief__summary">{expLead.data.summary}</p>
             <a href={`/explainers/${expLead.slug}/`} class="button">Read the explainer</a>
@@ -159,7 +170,7 @@ const shortDate = (d: Date) =>
               {expMore.map((e) => (
                 <a href={`/explainers/${e.slug}/`} class="brief-card">
                   {picOf(e) && <img src={picOf(e)} alt="" loading="lazy" />}
-                  <span class="meta-date">{shortDate(e.data.lastmod ?? e.data.date)}</span>
+                  <span class="meta-date">{topicOf(e.slug)}</span>
                   <span class="brief-card__title">{e.data.title}</span>
                 </a>
               ))}
