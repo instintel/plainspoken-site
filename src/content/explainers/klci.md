@@ -2,8 +2,8 @@
 title: "What The FBM KLCI Is, And What It Says About Bursa Malaysia"
 term: "KLCI (FBM KLCI)"
 date: 2026-10-18
-lastmod: 2026-12-16
-summary: "The FBM KLCI is Malaysia's main share index. It tracks the 30 biggest companies on Bursa Malaysia, rising to 50 from Dec 21, 2026."
+lastmod: 2026-12-19
+summary: "The FBM KLCI is Malaysia's main share index. It tracked Bursa Malaysia's 30 biggest companies to Dec 18, 2026, and tracks 50 from Dec 21."
 topic: "More"
 tags: ["klci", "fbm klci", "bursa malaysia", "malaysia stock market", "ftse bursa malaysia"]
 author: "plainspoken"
@@ -11,11 +11,11 @@ type: "explainer"
 draft: false
 ---
 
-*Updated Dec 16, 2026*
+*Updated Dec 19, 2026*
 
-The FBM KLCI is Malaysia's main share index: one number that follows the share prices of the biggest companies on Bursa Malaysia, the country's stock exchange. It tracks 30 companies until Dec 21, 2026, when it grows to 50. If you own Malaysian shares, or a unit trust that holds them, the KLCI is a quick read on how the biggest of them did that day.
+The FBM KLCI is Malaysia's main share index: one number that follows the share prices of the biggest companies on Bursa Malaysia, the country's stock exchange. It tracked 30 companies up to Friday, Dec 18, 2026, and tracks 50 from Monday, Dec 21, 2026. If you own Malaysian shares, or a unit trust that holds them, the KLCI is a quick read on how the biggest of them did that day.
 
-Its full name is the FTSE Bursa Malaysia KLCI. Moves are given in points and in percent, and the percent is the one to look at, because it lets you compare days. On Dec 16, 2026, the KLCI fell 9.92 points, or 0.65%, to end at 1,512.68, its 12th lower close in a row.
+Its full name is the FTSE Bursa Malaysia KLCI. Moves are given in points and in percent, and the percent is the one to look at, because it lets you compare days. On Dec 18, 2026, the KLCI rose 4.84 points to end at 1,516.48. That was its first higher close after 13 lower closes in a row, from Dec 1 to Dec 17, 2026.
 
 ## The Companies Are Picked By Size, Twice A Year.
 
@@ -27,23 +27,23 @@ Each company counts in proportion to its size, but only its free float counts: t
 
 ## The KLCI Doesn't Always Move With Your Shares Or The Economy.
 
-Your own shares can go the other way, since the KLCI doesn't cover every company. It doesn't always follow the economy day to day either. On Oct 16, 2026, the KLCI fell nearly 1% on the same day Malaysia's growth figure came in better than expected.
+Your own shares can go the other way, since the KLCI doesn't cover every company. It doesn't always follow the economy day to day either. On Oct 16, 2026, the KLCI fell nearly 1% on the same day Malaysia's [growth figure](/explainers/gdp/) came in better than expected.
 
 Over a whole year it swings too. The KLCI ended November 2025 at 1,604.47, climbed to 1,740.88 at the end of January 2026, then ended November 2026 at 1,609.40, almost back where it started.
 
-## The KLCI Grows From 30 To 50 Companies From Dec 21, 2026.
+## The KLCI Has 50 Companies From Dec 21, 2026, Up From 30.
 
-Bursa Malaysia and FTSE Russell announced the change on Aug 20, 2026, and named the 20 newcomers on Dec 3. They include Eco-Shop Marketing, Top Glove Corporation, KPJ Healthcare and TIME dotCom, plus IGB Real Estate Investment Trust, a REIT (a company that owns buildings and pays out the rent it collects). None of the 30 current companies leaves.
+Bursa Malaysia and FTSE Russell announced the change on Aug 20, 2026, and named the 20 newcomers on Dec 3. They include Eco-Shop Marketing, Top Glove Corporation, KPJ Healthcare and TIME dotCom, plus IGB Real Estate Investment Trust, a REIT (a company that owns buildings and pays out the rent it collects). All 30 companies that made up the KLCI to Dec 18, 2026, stay in.
 
 Adding the 20 happens in two steps. From the start of business on Dec 21, 2026, the 20 join at half their full weight. FTSE Russell has set June 21, 2027, at its June 2027 review, for them to count in full. Spreading it out is meant to ease a rush of buying and selling on one day.
 
-On FTSE Russell's Dec 3 figures, the 50-company KLCI will cover about 70.5% of the total market value of Bursa's Main Market, up from about 58.8% with 30. From Dec 21, 2026, the Mid 70, an index of mid-sized companies, shrinks to 50 companies and becomes the Mid Cap index.
+FTSE Russell's Dec 3, 2026, figures put the 50-company KLCI at about 70.5% of the total market value of Bursa's Main Market, against about 58.8% for the 30-company KLCI. From Dec 21, 2026, the Mid 70, an index of mid-sized companies, shrinks to 50 companies and becomes the Mid Cap index.
 
-![The 50-company KLCI will cover about 70.5% of the Main Market's value (Chart). Share of Bursa Malaysia's Main Market value that the KLCI's companies make up, with 30 now and 50 from Dec 21, 2026, in percent, on FTSE Russell's Dec 3 figures.](/images/explainers/klci/chart-klci-2026-12-16.png)
+![FTSE Russell puts the 50-company KLCI at about 70.5% of the Main Market (Chart). Percent of Bursa Malaysia's Main Market value held by KLCI companies, 30 up to Dec 18, 2026, and 50 from Dec 21, 2026, on FTSE Russell's Dec 3, 2026, figures.](/images/explainers/klci/chart-klci-2026-12-19.png)
 
-## The Next Dates Are Dec 21, 2026, And June 21, 2027.
+## The Two Dates Are Dec 21, 2026, And June 21, 2027.
 
-- Monday, Dec 21, 2026: the KLCI grows to 50 companies, with the 20 new ones at half weight
+- Monday, Dec 21, 2026: the KLCI has 50 companies from the start of business, with the 20 new ones at half weight
 - Monday, June 21, 2027: the 20 new companies count at full weight
 
 ## Sources
@@ -53,4 +53,4 @@ On FTSE Russell's Dec 3 figures, the 50-company KLCI will cover about 70.5% of t
 - [FTSE Russell: FTSE Bursa Malaysia index series enhancement FAQ](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/policy-documents/ftse-bursa-malaysia-index-series-enhancement-faq.pdf)
 - [The Star: FBM KLCI to expand to 50 stocks in first major revamp since 2009](https://www.thestar.com.my/business/business-news/2026/08/20/fbm-klci-to-expand-to-50-stocks-in-first-major-revamp-since-2009)
 - [The Star: FBM KLCI falls nearly 1% despite better-than-expected GDP growth](https://www.thestar.com.my/business/business-news/2026/10/16/fbm-klci-falls-nearly-1-despite-better-than-expected-gdp-growth)
-- [Bernama: Bursa Malaysia ends lower as external headwinds dampen recovery prospects (Dec 16, 2026)](https://www.bernama.com/en/market/news.php?id=2648854)
+- [Bernama: Bursa Malaysia snaps 13-day losing streak as late buying lifts FBM KLCI (Dec 18, 2026)](https://www.bernama.com/en/market/news.php?id=2649678)
