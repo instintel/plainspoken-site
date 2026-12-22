@@ -2,8 +2,8 @@
 title: "What Foreign Fund Flows On Bursa Mean, And Who Is Buying"
 term: "Foreign Fund Flows"
 date: 2026-11-17
-lastmod: 2026-12-16
-summary: "Foreign fund flows are foreign investors' buying minus selling on Bursa Malaysia. In the week to Dec 11, they sold a net RM631.5 million."
+lastmod: 2026-12-22
+summary: "Foreign fund flows are foreign investors' buying minus selling on Bursa Malaysia. In the week to Dec 18, they sold a net RM1.43 billion."
 topic: "More"
 tags: ["foreign funds bursa", "aliran dana asing", "klci", "bursa malaysia", "foreign investors"]
 author: "plainspoken"
@@ -11,11 +11,11 @@ type: "explainer"
 draft: false
 ---
 
-*Updated Dec 16, 2026*
+*Updated Dec 22, 2026*
 
-Foreign fund flows on Bursa Malaysia, the country's stock exchange, are the value of shares foreign investors buy there, minus the value they sell. In the week to Dec 11, 2026, foreign institutions sold a net RM631.5 million, selling more than they bought on four of the five trading days.
+Foreign fund flows on Bursa Malaysia, the country's stock exchange, are the value of shares foreign investors buy there, minus the value they sell. In the week to Dec 18, 2026, foreign institutions sold a net RM1.43 billion, more than double the RM631.5 million of the week before. They sold more than they bought on all five trading days.
 
-Local retail investors, people trading their own money, bought a net RM412.7 million that week, after two weeks of net selling. If you trade shares yourself, you're in that retail group.
+Local retail investors, people trading their own money, bought a net RM422.0 million that week, their second week of net buying in a row. If you trade shares yourself, you're in that retail group.
 
 ## Investment Banks Count The Flows Every Week.
 
@@ -27,11 +27,11 @@ The groups come from Bursa Malaysia's own trading data, and Bursa changed how it
 
 ## Net Selling Means Foreign Funds Sold More Than They Bought.
 
-Net is the buying minus the selling. So in the week to Dec 11, foreign funds bought shares too, just RM631.5 million less than they sold.
+Net is the buying minus the selling. So in the week to Dec 18, foreign funds bought shares too, just RM1.43 billion less than they sold.
 
-Every share sold has a buyer, so one group's net selling shows up as another group's net buying. That week, local institutions bought a net RM218.8 million, and local retail investors bought RM412.7 million. Put together, that's the same RM631.5 million foreign funds sold. Foreign funds sold the most in financial services shares, a net RM229.6 million.
+Every share sold has a buyer, so one group's net selling shows up as another group's net buying. That week, local institutions bought a net RM1.01 billion, and local retail investors bought RM422.0 million. Put together, that's the same RM1.43 billion foreign funds sold. Foreign funds sold the most in financial services shares, a net RM809.8 million.
 
-![Foreign funds sold a net RM631.5 million of shares in the week to Dec 11 (Diagram). Each investor group's net buying or selling of Bursa Malaysia shares in the week ended Dec 11, 2026. Net means buying minus selling.](/images/explainers/foreign-fund-flows/diagram-foreign-fund-flows-2026-12-16.png)
+![Foreign funds sold a net RM1.43 billion of shares in the week to Dec 18 (Diagram). Each investor group's net buying or selling of Bursa Malaysia shares in the week ended Dec 18, 2026. Net means buying minus selling.](/images/explainers/foreign-fund-flows/diagram-foreign-fund-flows-2026-12-22.png)
 
 ## In 2025, Foreign Funds Sold More Than Five Times As Much As In 2024.
 
@@ -50,6 +50,6 @@ The main US interest rate is set by the [US Federal Reserve](/explainers/federal
 - [Federal Reserve: FOMC statement, Dec 9, 2026](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
 - [Federal Reserve: FOMC meeting calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
 - [MBSB Research: Weekly Fund Flow, week ended Jan 9, 2026, with the 2025 totals](https://www.midf.com.my/sites/corporate/files/2026-01/weekly_fund_flow-week_ended_9_january-mbsbr-120126_0.pdf)
-- [The Star: Offshore funds exit Bursa Malaysia to tune of RM631.5mil net, Dec 14, 2026](https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net)
+- [The Star: Foreigners sell, locals pick up the pieces on Bursa, Dec 22, 2026](https://www.thestar.com.my/business/business-news/2026/12/22/foreigners-sell-locals-pick-up-the-pieces-on-bursa)
 - [The Star: Bursa Malaysia reclassifies nominee trades, Apr 6, 2026](https://www.thestar.com.my/business/business-news/2026/04/06/bursa-malaysia-reclassifies-nominee-trades-into-retail-institutional-segments)
 - [Bernama: Bursa Malaysia's close and Mohd Sedek Jantan's comments, Nov 11, 2026](https://bernama.com/en/news.php?id=2632870)
