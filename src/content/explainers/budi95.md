@@ -2,8 +2,8 @@
 title: "What BUDI95 Is, And What It Does To Your Petrol Bill"
 term: "BUDI95"
 date: 2026-10-15
-lastmod: 2026-12-18
-summary: "BUDI95 lets eligible Malaysians buy RON95 petrol at RM1.99 a litre, up to a monthly limit. The government pays the rest of the price."
+lastmod: 2026-12-24
+summary: "BUDI95 lets eligible Malaysians buy RON95 petrol at a fixed, lower price, up to a monthly limit. The government pays the rest of the price."
 topic: "Fuel and subsidies"
 tags: ["budi95", "ron95 price", "harga minyak", "fuel subsidy", "ministry of finance"]
 author: "plainspoken"
@@ -11,9 +11,9 @@ type: "explainer"
 draft: false
 ---
 
-*Updated Dec 18, 2026*
+*Updated Dec 24, 2026*
 
-BUDI95 is the government scheme that lets eligible Malaysians buy RON95 petrol at RM1.99 a litre, up to a monthly limit. Anyone outside the scheme, or past their limit, pays the full price the Ministry of Finance (MOF) resets every week, RM3.37 a litre for Dec 17 to 23, 2026, down from RM3.42 the week before.
+BUDI95 is the government scheme that lets eligible Malaysians buy RON95 petrol at RM1.99 a litre, up to a monthly limit. Anyone outside the scheme, or past their limit, pays the full price the Ministry of Finance (MOF) resets every week, RM3.37 a litre for Dec 24 to 30, 2026, the same as the week before.
 
 The full price is what a litre costs with no help from the government, often called the unsubsidised price. A subsidy is the part of the price the government pays for you.
 
@@ -21,7 +21,7 @@ The full price is what a litre costs with no help from the government, often cal
 
 The scheme started on Sep 30, 2025. There's nothing to sign up for. At the petrol station you verify yourself with your MyKad, at a reader on the pump or inside the shop, and then pay however you like: cash, card or e-wallet.
 
-A few groups get special treatment. Full-time e-hailing drivers get a bigger allowance than everyone else, and registered boat owners can qualify without a driving licence.
+Full-time e-hailing drivers get a bigger allowance than everyone else, and registered boat owners can qualify without a driving licence.
 
 ## Each Person Gets 300 Subsidised Litres A Month.
 
@@ -33,24 +33,24 @@ That limit has already changed twice. The government cut it to 200 litres from A
 
 On every BUDI95 litre, the government covers the difference between the BUDI95 price and that week's full price. When the scheme started, the full price of RON95 was RM2.60, so the government's part was 61 sen a litre.
 
-For Dec 17 to 23, 2026, the full price is RM3.37. That means the government now covers RM1.38 of every BUDI95 litre, or 41% of the full price, which is less than you pay yourself. A week earlier, its part was RM1.43, or 42%.
+For Dec 24 to 30, 2026, the full price is RM3.37. That means the government covers RM1.38 of every BUDI95 litre, or 41% of the full price, which is less than you pay yourself.
 
 When presenting Budget 2027, the government put fuel subsidies at about RM40 billion. On Oct 24, 2026, Prime Minister Anwar Ibrahim said the government would keep the BUDI95 price where it is. If oil prices keep rising, he said, the cost could reach RM42 billion to RM45 billion a year.
 
-![The government pays RM1.38 of every BUDI95 litre for Dec 17 to 23 (Diagram). How the full price of a litre of RON95 is split for an eligible BUDI95 driver, Dec 17 to 23, 2026, in ringgit.](/images/explainers/budi95/diagram-budi95-2026-12-18.png)
+![The government pays RM1.38 of every BUDI95 litre for Dec 24 to 30 (Diagram). How the full price of a litre of RON95 is split for an eligible BUDI95 driver, Dec 24 to 30, 2026, in ringgit.](/images/explainers/budi95/diagram-budi95-2026-12-24.png)
 
 ## The Weekly Full Price Reaches You Past Your Limit.
 
 If you drive your own car and stay within 300 litres a month, the weekly price changes don't touch your tank.
 
-Things change if you go past your limit, or if you fill up for a business that isn't covered by the scheme. Those litres are charged at whatever MOF set for that week, and that price has gone from RM2.60 when BUDI95 started to RM3.37 for Dec 17 to 23, 2026.
+Things change if you go past your limit, or if you fill up for a business that isn't covered by the scheme. Those litres are charged at whatever MOF set for that week, and that price has gone from RM2.60 when BUDI95 started to RM3.37 for Dec 24 to 30, 2026.
 
-Diesel works the same way under a separate scheme, BUDI Diesel, where eligible diesel vehicle owners pay RM2.10 a litre, still the price for Dec 17 to 23, 2026.
+Diesel works the same way under a separate scheme, BUDI Diesel, where eligible diesel vehicle owners pay RM2.10 a litre, still the price for Dec 24 to 30, 2026.
 
 ## MOF Sets Prices Weekly, And Your Allowance Resets Monthly.
 
 - Every week, usually on Wednesday evening: MOF announces the next week's full fuel prices, which apply from Thursday
-- Expected Wednesday, Dec 23, 2026: MOF's full prices for Dec 24 to 30, 2026, on its usual weekly timing
+- Expected Wednesday, Dec 30, 2026: MOF's full prices for Dec 31, 2026 to Jan 6, 2027, on its usual weekly timing
 - Friday, Jan 1, 2027: everyone's BUDI95 allowance resets to 300 litres for the month
 
 ## Sources
@@ -58,6 +58,6 @@ Diesel works the same way under a separate scheme, BUDI Diesel, where eligible d
 - [Ministry of Finance: full-time e-hailing drivers and boat owners eligible for BUDI95, Oct 1, 2025](https://mof.gov.my/portal/en/news/press-citations/full-time-e-hailing-drivers-eligible-for-budi95-petrol-subsidy-starting-oct-15-mof)
 - [Ministry of Finance: non-subsidised RON95 set at RM2.60 as BUDI95 begins](https://mof.gov.my/portal/en/news/press-release/non-subsidised-ron95-retail-price-set-at-rm2-60-per-litre-as-budi95-commences)
 - [Ministry of Finance: BUDI MADANI monthly limit back to 300 litres from Sep 1, 2026](https://mof.gov.my/portal/en/news/press-citations/budi-madani-monthly-eligibility-limit-raised-back-to-300-litres-from-today)
-- [Ministry of Finance: fuel prices for Dec 17 to 23, 2026, media release in Malay, Dec 16, 2026](https://www.mof.gov.my/portal/images/2026/12/16/Siaran-Media-Harga-Produk-Petrol-16122026.pdf)
+- [Ministry of Finance: fuel prices for Dec 24 to 30, 2026, media release in Malay, Dec 23, 2026](https://www.mof.gov.my/portal/images/2026/12/23/Siaran-Media-Harga-Petroleum-23122026.pdf)
 - [Bernama: government prepared to absorb fuel subsidy costs of up to RM45 billion a year, Oct 24, 2026](https://www.bernama.com/en/news.php?id=2625021)
 - [Malay Mail: Budget 2027, govt allocates RM80b for subsidies, Oct 9, 2026](https://malaymail.com/news/malaysia/2026/10/09/budget-2027-govt-allocates-rm80b-for-subsidies-str-and-sara-rises-to-rm16b/238434)
