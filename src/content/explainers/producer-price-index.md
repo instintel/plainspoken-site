@@ -48,7 +48,7 @@ Each month's PPI comes out near the end of the following month, and DOSM's relea
 ## Sources
 
 - [Department of Statistics Malaysia (DOSM), Producer Price Index Local Production, October 2026](https://www.dosm.gov.my/uploads/release-content/file_20261127083021.pdf)
-- [Department of Statistics Malaysia (DOSM), Producer Price Index release page, with the next release date](https://www.dosm.gov.my/portal-main/release-content/producer-price-index--local-production-oct2026)
+- [Department of Statistics Malaysia (DOSM), Producer Price Index Local Production, November 2026](https://www.dosm.gov.my/portal-main/release-content/producer-price-index--local-production-nov2026)
 - [Business Today, Producer Price Index Rises 13.4% In November, Driven By Mining And Manufacturing, Dec 28, 2026](https://www.businesstoday.com.my/2026/12/28/producer-price-index-rises-13-4-in-november-driven-by-mining-and-manufacturing/)
 - [Portal Berita RTM, Kenaikan IHPR Malaysia sederhana kepada 13.4 peratus pada November, Dec 28, 2026](https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/kenaikan-ihpr-malaysia-sederhana-kepada-13-4-peratus-pada-november/)
 - [The Star, Malaysia inflation remained at 1.9% in Nov, Dec 18, 2026](https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-inflation-remained-at-19-in-nov)

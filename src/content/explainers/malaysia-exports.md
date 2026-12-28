@@ -33,7 +33,7 @@ They are called [E&E products](/explainers/electronics-exports/). In 2025 they m
 
 The figure feeds into growth in [GDP](/explainers/gdp/), or gross domestic product, the measure of how much the whole economy produces. From July to September 2026, the economy grew 5.5%, DOSM said.
 
-The figure is in ringgit, so it includes price changes as well as the amount shipped. In October 2026, DOSM's trade price measure showed export prices 9.6% higher than a year earlier, while the amount shipped was 47.1% higher.
+The figure is in ringgit, so it includes price changes as well as the amount shipped. In November 2026, DOSM's trade price measure showed export prices 11.2% higher than a year earlier, while the amount shipped was 57.8% higher.
 
 ## The Latest Figure Is RM236.9 Billion, For November 2026.
 
@@ -60,7 +60,7 @@ Meanwhile, on Nov 25, 2026, the US proposed a new tariff on Malaysian goods, a t
 
 - [MITI: trade performance 2025](https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_2025.pdf)
 - [DOSM: Malaysia external trade statistics, November 2026](https://www.dosm.gov.my/uploads/release-content/file_20261218104541.pdf)
-- [DOSM: Malaysia External Trade Indices, October 2026](https://www.dosm.gov.my/portal-main/release-content/malaysia-external-trade-indices-oct2026)
+- [DOSM: Malaysia External Trade Indices, November 2026](https://www.dosm.gov.my/portal-main/release-content/malaysia-external-trade-indices-nov2026)
 - [MITI: trade performance, October 2026](https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf)
 - [Office of the US Trade Representative: proposed action in the Section 301 investigation of Malaysia, Federal Register, Dec 3, 2026](https://www.federalregister.gov/documents/2026/12/03/2026-24542/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301)
 - [Malay Mail (Bernama): RM42b trade surplus, 75.4pc export growth: Malaysia posts blockbuster Nov figures, Dec 18, 2026](https://www.malaymail.com/news/money/2026/12/18/rm42b-trade-surplus-754pc-export-growth-malaysia-posts-blockbuster-nov-figures/247665)
