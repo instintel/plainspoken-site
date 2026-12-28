@@ -1,8 +1,9 @@
 ---
-title: "King's decree: trade minister stays, UMNO says it's in opposition"
+title: "Zahid says King decreed BN ministers' return to Cabinet"
 date: 2026-12-24
-summary: "Trade minister Johari Abdul Ghani says he will heed the King's decree and stay. UMNO says its 12 have formally resigned and it is now in the opposition."
-tags: ["agong titah menteri", "king decree ministers", "umno", "johari abdul ghani", "ringgit"]
+lastmod: 2026-12-28
+summary: "Barisan Nasional chairman Zahid Hamidi says BN ministers will return to the Cabinet and the King decreed an election by June 2027. Anwar has confirmed neither."
+tags: ["agong titah menteri", "king decree ministers", "umno", "ge16", "ringgit"]
 author: "plainspoken"
 type: "trending"
 image: /images/trending/2026-12-24/photo-king-decree-ministers-2026-12-24.jpg
@@ -11,24 +12,20 @@ draft: false
 
 *2-minute read*
 
-Trade minister Johari Abdul Ghani says he'll heed the King's decree and stay in the Cabinet until the term ends. His party, UMNO, says its ministers and deputies have formally resigned, and that it's now in the opposition.
+**Update, Dec 28:** Barisan Nasional (BN) chairman Ahmad Zahid Hamidi says he and BN's ministers and deputies are going back to their government posts, six days after BN pulled its support. He says the King decreed it, and also decreed that the next general election be held by June 2027.
 
 ![Photo of a lit cable-stayed bridge over a lake in Putrajaya, just after sunset.](/images/trending/2026-12-24/photo-king-decree-ministers-2026-12-24.jpg)
 
-His Majesty Sultan Ibrahim, King of Malaysia, decreed on Thursday morning that all ministers and deputy ministers stay in the federal government. The palace gave stability as the reason, and said the decree lets the government serve out its term.
+Zahid said this on Sunday, Dec 27, after an audience with His Majesty Sultan Ibrahim, King of Malaysia, in Johor Bahru. The palace had put out no statement on that audience by Sunday, Malaysiakini reported.
 
-UMNO replied that afternoon. It thanked the King, and said its 12 ministers and deputies had handed in formal resignation letters, so they're no longer in a position to stay. Johari is one of the 12. A special party assembly on Jan 9 will set its direction, UMNO said.
+Prime Minister Anwar Ibrahim hasn't confirmed Zahid's return or the June date. He is due to meet the King on Monday, Dec 28. He says appointing ministers and dissolving Parliament rest on the prime minister's advice and the King's powers. On Dec 25, he said he had advised the King to accept Zahid's resignation as Deputy Prime Minister.
 
-Earlier this week:
+How it got here:
 
-- **Monday:** Barisan Nasional (BN), the coalition UMNO leads, pulled its support, saying it had lost confidence in Prime Minister Anwar Ibrahim. BN chairman Ahmad Zahid Hamidi said Anwar broke their 2022 agreement by moving to replace him as Deputy Prime Minister
-- **Tuesday:** Anwar put decisions on the BN posts on hold, saying some BN ministers were willing to stay
-- **Wednesday:** UMNO said all 12 had handed in their letters
+- **Dec 21:** BN, the coalition UMNO leads, pulled its support, saying it had lost confidence in Anwar. Zahid said Anwar broke their 2022 agreement by moving to replace him
+- **Dec 24:** The palace said the King had decreed that all ministers and deputies stay, for stability. Trade minister Johari Abdul Ghani said he would. UMNO said its 12 had formally resigned
+- **Dec 27:** Zahid said BN had acted to defend its dignity, and never meant to bring down the government
 
-Anwar says 126 of the 218 MPs back him, a majority. Zahid wants Parliament dissolved so voters decide.
+Anwar says 126 MPs back him, a majority. UMNO's special assembly on Jan 9 is still on.
 
-By 6pm on Thursday, we found no reply to the decree from Anwar or the other 11.
-
-For your money, Johari says he's staying at trade and investment, and Budget 2027 has passed Parliament. The [new finance minister](/daily-briefs/2026-12-22/) isn't one of the 12.
-
-The [KLCI](/explainers/klci/), Bursa's main index, closed 0.7% higher on Thursday, helped by a longer US-China trade truce, The Star reported. The [ringgit](/explainers/ringgit/) ended at 4.1560 to the US dollar. On Monday it touched 4.194, its weakest since November 2025.
+For your money, Budget 2027 has already passed Parliament. The [KLCI](/explainers/klci/), Bursa's main index, ended the week BN quit 2% higher, at 1,547.52. The [ringgit](/explainers/ringgit/) ended Dec 24 near 4.16 to the US dollar. On Dec 21 it touched 4.194, its weakest since November 2025. Bursa reopens on Dec 28.
