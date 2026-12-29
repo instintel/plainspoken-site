@@ -1,9 +1,9 @@
 ---
-title: "Zahid says King decreed BN ministers' return to Cabinet"
+title: "Zahid won't return as Deputy PM, Anwar says"
 date: 2026-12-24
-lastmod: 2026-12-28
-summary: "Barisan Nasional chairman Zahid Hamidi says BN ministers will return to the Cabinet and the King decreed an election by June 2027. Anwar has confirmed neither."
-tags: ["agong titah menteri", "king decree ministers", "umno", "ge16", "ringgit"]
+lastmod: 2026-12-29
+summary: "Anwar says Zahid won't return as Deputy Prime Minister and is being offered a post in the PM's Department. Fadillah Yusof is now the only Deputy PM."
+tags: ["cabinet reshuffle", "zahid hamidi", "rombakan kabinet", "umno", "ringgit"]
 author: "plainspoken"
 type: "trending"
 image: /images/trending/2026-12-24/photo-king-decree-ministers-2026-12-24.jpg
@@ -12,20 +12,25 @@ draft: false
 
 *2-minute read*
 
-**Update, Dec 28:** Barisan Nasional (BN) chairman Ahmad Zahid Hamidi says he and BN's ministers and deputies are going back to their government posts, six days after BN pulled its support. He says the King decreed it, and also decreed that the next general election be held by June 2027.
+**Update, Dec 29:** Ahmad Zahid Hamidi won't return as Deputy Prime Minister. Prime Minister Anwar Ibrahim said on Tuesday that he is offering Zahid a minister's post in the Prime Minister's Department instead, with the King's consent.
 
 ![Photo of a lit cable-stayed bridge over a lake in Putrajaya, just after sunset.](/images/trending/2026-12-24/photo-king-decree-ministers-2026-12-24.jpg)
 
-Zahid said this on Sunday, Dec 27, after an audience with His Majesty Sultan Ibrahim, King of Malaysia, in Johor Bahru. The palace had put out no statement on that audience by Sunday, Malaysiakini reported.
+If Zahid accepts, Anwar said, he'll have to take a new oath, because his resignation was accepted. Zahid has until Dec 31 to decide. Fadillah Yusof is now the only Deputy PM. UMNO's Khaled Nordin, Anwar's choice for the job, turned the post down last week.
 
-Prime Minister Anwar Ibrahim hasn't confirmed Zahid's return or the June date. He is due to meet the King on Monday, Dec 28. He says appointing ministers and dissolving Parliament rest on the prime minister's advice and the King's powers. On Dec 25, he said he had advised the King to accept Zahid's resignation as Deputy Prime Minister.
+What else Anwar said:
+
+- **Higher education minister:** Lukanisman Awang Sauni, the deputy foreign minister, replaces Zambry Abdul Kadir of Barisan Nasional (BN)
+- **Deputy ministers:** Lo Su Fui moves to the foreign ministry, and Suhaili Abdul Rahman takes his Federal Territories role
+- **UMNO ministers who resigned:** They have until Dec 31 to confirm they're staying, or they lose their posts
+
+On Monday, after Anwar met the King, the palace said ministers and deputies would resume their duties. The federal government stays as it is, it said, until the prime minister advises on dissolving Parliament. It didn't mention June 2027, the date Zahid says the King set for the next general election.
 
 How it got here:
 
-- **Dec 21:** BN, the coalition UMNO leads, pulled its support, saying it had lost confidence in Anwar. Zahid said Anwar broke their 2022 agreement by moving to replace him
-- **Dec 24:** The palace said the King had decreed that all ministers and deputies stay, for stability. Trade minister Johari Abdul Ghani said he would. UMNO said its 12 had formally resigned
-- **Dec 27:** Zahid said BN had acted to defend its dignity, and never meant to bring down the government
+- **Dec 21:** BN, the coalition Zahid chairs, pulled its support. Zahid said it had lost confidence in Anwar, and that he broke their 2022 agreement by moving to replace him
+- **Dec 22:** Anwar said 126 MPs back him, a majority
+- **Dec 24:** The palace said the King had decreed that all ministers and deputies stay, for stability
+- **Dec 27:** Zahid said the King had decreed that he and BN's ministers return
 
-Anwar says 126 MPs back him, a majority. UMNO's special assembly on Jan 9 is still on.
-
-For your money, Budget 2027 has already passed Parliament. The [KLCI](/explainers/klci/), Bursa's main index, ended the week BN quit 2% higher, at 1,547.52. The [ringgit](/explainers/ringgit/) ended Dec 24 near 4.16 to the US dollar. On Dec 21 it touched 4.194, its weakest since November 2025. Bursa reopens on Dec 28.
+For your money, Budget 2027 has already passed Parliament. The [KLCI](/explainers/klci/), Bursa's main index, rose for a fourth day on Monday to 1,559.61. The [ringgit](/explainers/ringgit/) eased to 4.1655 to the US dollar.
