@@ -23,7 +23,7 @@ The most a household can get over the year is RM1,800, or RM3,000 if it's also o
 
 The Ministry of Finance (MOF) said on Dec 31, 2026 that about eight million people will get monthly SARA in 2027.
 
-![Monthly SARA can add up to RM1,800 in 2027, or RM3,000 on the eKasih list (Chart). The most SARA credit one recipient can get over 2027. The two bigger bars are for STR households earning up to RM2,500 a month, paid in all 12 months.](/images/budget/2027/chart-sara-per-person-2027-2027-01-01.png)
+![Monthly SARA can reach RM1,800 in 2027, or RM3,000 on the eKasih list (Chart). The most SARA credit one recipient can get over 2027. The two bigger bars are for STR households earning up to RM2,500 a month, paid in all 12 months.](/images/budget/2027/chart-sara-per-person-2027-2027-01-01.png)
 
 ## Not on STR: RM100 twice, if you're 18 or older.
 
