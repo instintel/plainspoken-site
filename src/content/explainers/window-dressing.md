@@ -2,7 +2,7 @@
 title: "What Window Dressing Means For Shares As The Year Ends"
 term: "Window Dressing"
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 summary: "Window dressing is when fund managers buy or sell shares just before a reporting date, so what the fund holds looks better on that day."
 topic: "More"
 tags: ["window dressing bursa", "window dressing shares", "fund managers", "klci", "unit trust malaysia"]
@@ -11,7 +11,7 @@ type: "explainer"
 draft: false
 ---
 
-*Updated Dec 29, 2026*
+*Updated Jan 1, 2027*
 
 Window dressing is when fund managers buy or sell shares just before a reporting date, so that what the fund holds looks better on that day. On Dec 23, 2026, the [FBM KLCI](/explainers/klci/), the main share index on Bursa Malaysia, the country's stock exchange, rose 10.45 points to 1,536.77. An analyst said the recent rise could be largely down to year-end window dressing by local institutions, meaning big Malaysian investors.
 
@@ -29,15 +29,15 @@ Thong Pak Leng of Rakuten Trade made the Dec 23, 2026, comment to Bernama. He po
 
 The weekly count of [who is buying and selling on Bursa](/explainers/foreign-fund-flows/) shows how much local institutions bought, but it can't separate window dressing from any other buying.
 
-## The KLCI Rose In All But One December From 2012 To 2025.
+## The KLCI Rose In All But Two Decembers From 2012 To 2026.
 
-That's 13 rises in 14 years, using closes reported by Bernama, The Star and The Edge. The count compares the index's last close in November, the level it ended the month on, with its last close in December. It starts in 2012, the earliest year from which every close was found. In December 2025 the KLCI rose 4.7%, from 1,604.47 to 1,680.11. The one fall came in December 2014, the same month those dealers were talking about window dressing. The KLCI dropped 3.3%, to 1,761.25.
+That's 13 rises in 15 years, using closes reported by Bernama, The Star and The Edge. The count compares the index's last close in November, the level it ended the month on, with its last close in December. It starts in 2012, the earliest year from which every close was found. In December 2025 the KLCI rose 4.7%, from 1,604.47 to 1,680.11.
 
-By Dec 28, 2026, the KLCI had dropped 3.1% this December, from 1,609.40 at the end of November to 1,559.61. On Dec 21, 2026, the index grew from 30 companies to 50. The 20 new ones, named on Dec 3, 2026, count at half weight until the June 2027 review.
+The KLCI fell in two Decembers, 2014 and 2026. In December 2014 it dropped 3.3%, to 1,761.25. In December 2026 it dropped 0.5%, from 1,609.40 at the end of November to 1,601.16 on Dec 31. On Dec 21, 2026, the index grew from 30 companies to 50. The 20 new ones, named on Dec 3, 2026, count at half weight until June 21, 2027.
 
-A count like this shows how often the index rose. It doesn't show what made it rise.
+A count like this shows how often the index rose. It doesn't show what made it rise or fall.
 
-![The KLCI rose in all but one December from 2012 to 2025 (Chart). Change in the FBM KLCI from its last close in November to its last close in December, in percent. It shows what happened, not why.](/images/explainers/window-dressing/chart-window-dressing-2026-12-29.png)
+![The KLCI rose in all but two Decembers from 2012 to 2026 (Chart). Change in the FBM KLCI from its last close in November to its last close in December, in percent. It shows what happened, not why.](/images/explainers/window-dressing/chart-window-dressing-2027-01-01.png)
 
 ## Two Studies Of US Funds Came To Different Answers.
 
